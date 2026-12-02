@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/About/
+/About/*
+!/About/About.xml
+!/src/
+/src/*
+!/src/BridgeNet.cs
+!/src/BridgeGameComponent.cs
+!/src/EventLog.cs
+!/src/Snapshot.cs
+!/Assemblies/
+/Assemblies/*
+!/Assemblies/RimWorldMCPBridge.dll
+!/build.ps1

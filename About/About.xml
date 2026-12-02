@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>local.rimworld.mcpbridge</packageId>
+  <name>RimWorld MCP Bridge</name>
+  <author>local</author>
+  <description>Local loopback bridge exposing colony state and player-level commands to an MCP server. Single-player, localhost only.</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modVersion>0.1.0</modVersion>
+</ModMetaData>
